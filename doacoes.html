@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doações – Casa Lar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a href="index.html"><img src="logo.jpg" alt="Casa Lar" height="56"></a>
+    <nav>
+      <a href="quem-somos.html">Quem somos</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="inscricao.html">Inscrição</a>
+      <a href="voluntariado.html">Voluntariado</a>
+      <a href="doacoes.html" class="doe ativo">Doe agora</a>
+      <a href="index.html#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="topo-pag">
+      <h1>Doe agora</h1>
+    </section>
+
+    <section class="texto">
+      <p>O Casa Lar é mantido por voluntários e por doações. Sua ajuda permite que a gente continue acolhendo, cuidando e oferecendo oportunidades para a comunidade.</p>
+      <p>Cada gesto conta: doe, divulgue e participe.</p>
+    </section>
+
+    <section class="secao">
+      <h2 class="titulo">Como ajudar</h2>
+      <div class="pincel"></div>
+      <div class="cards">
+        <article class="card">
+          <h3>Doação em dinheiro</h3>
+          <p>Contribua com o valor que puder.</p>
+
+          <!-- PREENCHER QUANDO A DIREÇÃO DEFINIR A FORMA DE DOAÇÃO -->
+          <div class="pix">
+            <p><strong>Chave Pix:</strong> <span id="chave">casalar086@hotmail.com</span></p>
+            <p><strong>Titular:</strong> Franciele Moisinho Queiroz de Paula.</p>
+            <button class="btn" type="button" onclick="copiarChave()">Copiar chave</button>
+            <p id="copiado" class="copiado"></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Doação de itens</h3>
+          <p>Aceitamos ofertas, doações, mantimentos e materiais. Alimentos, materiais para as oficinas e outros itens também ajudam muito. Você pode deixar na Casa Lar. Combine com a nossa equipe!</p>
+          <a class="btn alt" href="https://wa.me/5521978823670">Combinar pelo WhatsApp</a>
+        </article>
+
+        <article class="card">
+          <h3>Divulgue</h3>
+          <p>Compartilhe o Casa Lar com amigos, familiares e empresas. Quanto mais gente conhecer o nosso trabalho, mais vidas podemos alcançar.</p>
+          <a class="btn alt" href="https://www.instagram.com/casalar_ibnf">Seguir no Instagram</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Quer ajudar com o seu tempo?</h2>
+      <p>Também precisamos de voluntários.</p>
+      <a class="btn" href="voluntariado.html">Quero ser voluntário</a>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <h3>Contato</h3>
+    <p>E-mail: casalar086@gmail.com<br>WhatsApp: (21) 97882-3670<br>Instagram: @casalar_ibnf<br>Endereço: Rua Dona Irene, 66, Santa Rita, Nova Iguaçu, RJ<br>Atendimento ao público: quartas-feiras</p>
+    <p>Com o apoio da Igreja Batista Nova Filadélfia.</p>
+  </footer>
+
+  <script>
+    function copiarChave() {
+      var texto = document.getElementById("chave").textContent;
+      navigator.clipboard.writeText(texto).then(function () {
+        document.getElementById("copiado").textContent = "Chave copiada!";
+      });
+    }
+  </script>
+</body>
+</html>
